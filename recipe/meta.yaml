@@ -3,7 +3,7 @@
 
 package:
   name: r-traminer
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6fe782c8c67e85465b2aa84fdc610f7bbb90667ec9f35fb5a90623013b241ec8
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
